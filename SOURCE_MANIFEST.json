@@ -23,13 +23,13 @@
     },
     {
       "path": ".github/workflows/checks.yml",
-      "bytes": 2534,
-      "sha256": "8d01a27a91ac23c9b9a1dad0ad07fb49bae2410d38c3fc56828760606c444730"
+      "bytes": 2636,
+      "sha256": "45f382a0edb3d70d85e9d46666a81f51b256ba81a89e05c1eb34d92bfd4912ee"
     },
     {
       "path": ".github/workflows/dependency-audit.yml",
       "bytes": 2762,
-      "sha256": "fa5931fe184b29b53bcff26a870880633966d5a2e0bbb017c09b02dc8c0acc41"
+      "sha256": "af8fd7871e3f98e698778322c7d035a61938fb75df1cd124695bb45dc57d609b"
     },
     {
       "path": ".gitignore",
@@ -73,13 +73,13 @@
     },
     {
       "path": "SECURITY.md",
-      "bytes": 5201,
-      "sha256": "73f81503c929a42791a9662ffe0c35d02fd0e23bf7f9ec5ae76ead1f949e2437"
+      "bytes": 5321,
+      "sha256": "fbbd2441d699d4b5df5fd924de26055e31e0fa5739ec39f435239435f3e3f09a"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 75743,
-      "sha256": "540a45599df350a15cbfa3a854001784415e09939ab601f3912269eb060dedab"
+      "bytes": 87960,
+      "sha256": "18ec2f7e68844e8f536a399fff71a36a57b9bf00ac5ec76a537ee6dea2fb93ca"
     },
     {
       "path": "docs/ARCHITECTURE.md",
@@ -93,8 +93,8 @@
     },
     {
       "path": "docs/DEPENDENCIES.json",
-      "bytes": 118350,
-      "sha256": "c57f1a3e4bd67a516d2c9a91fc4b7e7097a08a16d182582d32378b01198f6cac"
+      "bytes": 122041,
+      "sha256": "519cf9d12a04941e35c882118abafff3bc75b8b894f886b5538e0803318aa17b"
     },
     {
       "path": "docs/LICENSING.md",
@@ -108,8 +108,8 @@
     },
     {
       "path": "docs/TESTING.md",
-      "bytes": 4849,
-      "sha256": "173ec24b8f58f2b4d08f490b3444ed0e7d9ff8ab4c4443d87889c31f0031a63b"
+      "bytes": 5308,
+      "sha256": "9a847f92362fb6378e14f7c3bc8d5d30729c08d06059a744a1eb64d61489ae87"
     },
     {
       "path": "docs/media/architecture.svg",
@@ -148,13 +148,13 @@
     },
     {
       "path": "package-lock.json",
-      "bytes": 374320,
-      "sha256": "33684603a3acad297f93c61bf142bcf68150ab250a51e599c2f48f2ea0c56214"
+      "bytes": 386436,
+      "sha256": "26ef6dbbbd28f1ae2d89664189edd59a94b50cfadf3aa5ba9b40cb700208593e"
     },
     {
       "path": "package.json",
-      "bytes": 1994,
-      "sha256": "ca1886d3fc6a16a1e9c9f0c6cfb65bf406ae6331141ee281b8d9ceaf690b4416"
+      "bytes": 1954,
+      "sha256": "c20f6efb59cfd235af77b253d2d1d4ba61f864c82593d9cf81523441ab546e6e"
     },
     {
       "path": "playwright.config.mjs",
@@ -353,8 +353,8 @@
     },
     {
       "path": "tests/cli-dependencies.test.mjs",
-      "bytes": 2616,
-      "sha256": "22aef6db69d594db25c8aa56f67dc3438699b3d7828360bca9c7110dbc54a818"
+      "bytes": 3494,
+      "sha256": "541b678dae6c815b5396287785d61cab86097ebe87b0fc337522889a3a1da330"
     },
     {
       "path": "tests/device-cache.test.mjs",
