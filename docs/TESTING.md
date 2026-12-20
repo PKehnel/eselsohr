@@ -18,10 +18,22 @@ First-time emulator downloads and browser installation need network access.
 | Dependency graph | `npm run audit:dependencies` |
 | Source secret scan | `npm run scan:secrets` |
 
-`npm test` also exercises the Firebase CLI's glob consumers: file discovery and
-exclusions, archive-helper expansion, controller loading and targeted temporary
-file cleanup. Keep these compatibility checks while the security override in
-[Security](../SECURITY.md#dependency-overrides) crosses the CLI's requested major.
+`npm test` exercises the Firebase CLI's file discovery, exclusions, archive
+expansion, controller loading and temporary file cleanup. It also checks the
+contents of a synthetic archive created by the CLI's local tar helper.
+Keep these checks while the [overrides](../SECURITY.md#dependency-overrides)
+cross major versions.
+
+For Firebase upgrades, verify that `npm ls @firebase/app` resolves a single core.
+An incremental update can leave Auth using an older peer while the SDK uses a
+nested copy. If that happens, update the shared packages together.
+
+```sh
+npm update @firebase/app @firebase/component @firebase/util --package-lock-only --prefer-dedupe
+```
+
+Review the diff, then run `npm ci` and `npm test`. The registry check verifies
+both resolution and Auth initialization.
 
 The acceptance command already includes tabs, sharing, typing and guidelines.
 Do not run them again without a reason. Related browser suites can share service

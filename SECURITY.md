@@ -71,15 +71,20 @@ should start with fresh app-only history.
 
 ## Dependency overrides
 
-The lockfile retains scoped compatibility/security overrides: Firebase Firestore's
-gRPC uses 1.14.6; Firebase CLI's Pub/Sub OpenTelemetry core uses 2.8.0; its gaxios
-6.x branch uses uuid 11.1.1. Firebase CLI's glob consumers use 14.0.3, resolving
-[cancellation bypass](https://github.com/isaacs/node-glob/security/advisories/GHSA-3g3m-2fjr-6pw4)
-and the inherited [minimatch denial of service](https://github.com/isaacs/minimatch/security/advisories/GHSA-g3hv-75wg-m249).
-These two findings affect development tooling; the browser dependency graph is
-unchanged. Glob 14 requires a newer major than the CLI currently requests, so
-check its glob consumers, clean installation, emulator authorization and local
-build/delivery behavior when updating this override. The project uses Node 24.
-Review consumer compatibility and remove overrides when upstream resolves the
-affected versions. A lockfile audit is evidence for the graph at scan time,
-not a claim of complete application security.
+All overrides are scoped to `firebase-tools`. Its Pub/Sub dependency uses
+OpenTelemetry core 2.8.0 and gaxios 6.7.1 uses uuid 11.1.1. The CLI compatibility
+tests cover two other overrides.
+
+- The CLI requests glob 14 directly. Its older archiver-utils, exegesis and
+  rimraf consumers still request glob 10. Only those requests use the 14.0.9
+  override to pick up [ignore fixes](https://github.com/advisories/GHSA-c6wh-w8c3-cv3g)
+  and a [patched minimatch](https://github.com/advisories/GHSA-hqmv-qgp3-jx75).
+- CLI 15 requests tar 7 for local build archives. Use tar 8.1.10 for those
+  requests to address [archive handling vulnerabilities](https://github.com/advisories/GHSA-7c32-79xj-j3jp).
+  `node-gyp` already accepts tar 8. Revisit this override when adopting
+  [CLI 16](https://github.com/firebase/firebase-tools/releases/tag/v16.0.0),
+  which also requires Java 25 for emulators.
+
+Run the [CLI compatibility tests](docs/TESTING.md), clean installation, audit,
+emulator authorization and local delivery checks when changing these overrides.
+Remove them as upstream consumers adopt patched versions.

@@ -5,9 +5,30 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
 
+const require = createRequire(import.meta.url);
+const cli = createRequire(require.resolve('firebase-tools/package.json'));
+
+test('Firebase CLI packs only the selected build output with its tar dependency', async t => {
+  const { createLocalBuildTarArchive } = cli('./lib/deploy/apphosting/util.js');
+  const directory = await mkdtemp(join(tmpdir(), 'eselsohr-cli-tar-'));
+  t.after(() => rm(directory, { recursive: true, force: true }));
+  await mkdir(join(directory, 'dist'));
+  await writeFile(join(directory, 'dist/index.html'), 'synthetic build');
+  await writeFile(join(directory, 'unselected.txt'), 'outside the build');
+
+  const file = await createLocalBuildTarArchive({ backendId: 'demo-eselsohr' }, directory, ['dist']);
+  t.after(() => rm(file, { force: true }));
+  const contents = [];
+  await cli('tar').list({
+    file,
+    async onEntry(entry) {
+      contents.push([entry.path, await entry.text()]);
+    },
+  });
+  assert.deepEqual(contents, [['dist/index.html', 'synthetic build']]);
+});
+
 test('Firebase CLI glob consumers preserve discovery, exclusions, controller loading and cleanup', async t => {
-  const require = createRequire(import.meta.url);
-  const cli = createRequire(require.resolve('firebase-tools/package.json'));
   const { listFiles } = cli('./lib/listFiles.js');
   const { file } = cli('archiver-utils');
   const { loadControllersSync } = cli('exegesis/lib/controllers/loadControllers.js');
