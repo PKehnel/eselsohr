@@ -8,54 +8,74 @@ The browser uses Firebase modules and their helpers. The locked production graph
 
 | Package path | Version | License |
 | --- | --- | --- |
-| `@firebase/ai` | 3.0.0 | Apache-2.0 |
-| `@firebase/analytics` | 0.10.25 | Apache-2.0 |
-| `@firebase/analytics-compat` | 0.2.31 | Apache-2.0 |
+| `@firebase/ai` | 3.2.0 | Apache-2.0 |
+| `@firebase/analytics` | 0.10.27 | Apache-2.0 |
+| `@firebase/analytics-compat` | 0.2.33 | Apache-2.0 |
 | `@firebase/analytics-types` | 0.8.5 | Apache-2.0 |
-| `@firebase/app` | 0.16.4 | Apache-2.0 |
-| `@firebase/app-check` | 0.13.1 | Apache-2.0 |
-| `@firebase/app-check-compat` | 0.4.7 | Apache-2.0 |
-| `@firebase/app-check-interop-types` | 0.3.5 | Apache-2.0 |
-| `@firebase/app-check-types` | 0.5.5 | Apache-2.0 |
-| `@firebase/app-compat` | 0.5.20 | Apache-2.0 |
+| `@firebase/app` | 0.16.8 | Apache-2.0 |
+| `@firebase/app-check` | 0.14.0 | Apache-2.0 |
+| `@firebase/app-check-compat` | 0.5.0 | Apache-2.0 |
+| `@firebase/app-check-interop-types` | 0.3.6 | Apache-2.0 |
+| `@firebase/app-check-types` | 0.6.0 | Apache-2.0 |
+| `@firebase/app-compat` | 0.5.24 | Apache-2.0 |
 | `@firebase/app-types` | 0.9.6 | Apache-2.0 |
-| `@firebase/auth` | 1.13.8 | Apache-2.0 |
-| `@firebase/auth-compat` | 0.6.13 | Apache-2.0 |
+| `@firebase/auth` | 1.13.13 | Apache-2.0 |
+| `@firebase/auth-compat` | 0.6.18 | Apache-2.0 |
 | `@firebase/auth-interop-types` | 0.2.6 | Apache-2.0 |
 | `@firebase/auth-types` | 0.13.2 | Apache-2.0 |
-| `@firebase/component` | 0.7.5 | Apache-2.0 |
-| `@firebase/data-connect` | 0.7.4 | Apache-2.0 |
-| `@firebase/database` | 1.1.5 | Apache-2.0 |
-| `@firebase/database-compat` | 2.1.7 | Apache-2.0 |
-| `@firebase/database-types` | 1.0.22 | Apache-2.0 |
-| `@firebase/firestore` | 4.19.0 | Apache-2.0 |
-| `@firebase/firestore-compat` | 0.4.16 | Apache-2.0 |
+| `@firebase/component` | 0.7.6 | Apache-2.0 |
+| `@firebase/crashlytics` | 0.2.1 | Apache-2.0 |
+| `@firebase/crashlytics/node_modules/@opentelemetry/api` | 1.10.0 | Apache-2.0 |
+| `@firebase/crashlytics/node_modules/@opentelemetry/core` | 3.1.1 | Apache-2.0 |
+| `@firebase/crashlytics/node_modules/@opentelemetry/instrumentation` | 0.301.2 | Apache-2.0 |
+| `@firebase/crashlytics/node_modules/@opentelemetry/instrumentation-document-load` | 0.70.1 | Apache-2.0 |
+| `@firebase/crashlytics/node_modules/@opentelemetry/instrumentation-fetch` | 0.301.2 | Apache-2.0 |
+| `@firebase/crashlytics/node_modules/@opentelemetry/instrumentation-xml-http-request` | 0.301.2 | Apache-2.0 |
+| `@firebase/crashlytics/node_modules/@opentelemetry/otlp-exporter-base` | 0.301.2 | Apache-2.0 |
+| `@firebase/crashlytics/node_modules/@opentelemetry/otlp-transformer` | 0.301.2 | Apache-2.0 |
+| `@firebase/crashlytics/node_modules/@opentelemetry/resources` | 3.1.1 | Apache-2.0 |
+| `@firebase/crashlytics/node_modules/@opentelemetry/sdk-logs` | 3.1.1 | Apache-2.0 |
+| `@firebase/crashlytics/node_modules/@opentelemetry/sdk-metrics` | 3.1.1 | Apache-2.0 |
+| `@firebase/crashlytics/node_modules/@opentelemetry/sdk-trace` | 3.1.1 | Apache-2.0 |
+| `@firebase/crashlytics/node_modules/@opentelemetry/semantic-conventions` | 1.45.0 | Apache-2.0 |
+| `@firebase/crashlytics/node_modules/@opentelemetry/web-common` | 0.301.2 | Apache-2.0 |
+| `@firebase/data-connect` | 0.7.5 | Apache-2.0 |
+| `@firebase/database` | 1.1.8 | Apache-2.0 |
+| `@firebase/database-compat` | 2.1.10 | Apache-2.0 |
+| `@firebase/database-types` | 1.0.23 | Apache-2.0 |
+| `@firebase/firestore` | 4.21.0 | Apache-2.0 |
+| `@firebase/firestore-compat` | 0.4.19 | Apache-2.0 |
 | `@firebase/firestore-types` | 3.0.5 | Apache-2.0 |
-| `@firebase/functions` | 0.14.0 | Apache-2.0 |
-| `@firebase/functions-compat` | 0.5.0 | Apache-2.0 |
+| `@firebase/functions` | 0.15.0 | Apache-2.0 |
+| `@firebase/functions-compat` | 0.5.1 | Apache-2.0 |
 | `@firebase/functions-types` | 0.6.5 | Apache-2.0 |
-| `@firebase/installations` | 0.6.24 | Apache-2.0 |
-| `@firebase/installations-compat` | 0.2.24 | Apache-2.0 |
+| `@firebase/installations` | 0.6.25 | Apache-2.0 |
+| `@firebase/installations-compat` | 0.2.25 | Apache-2.0 |
 | `@firebase/installations-types` | 0.5.5 | Apache-2.0 |
 | `@firebase/logger` | 0.5.2 | Apache-2.0 |
-| `@firebase/messaging` | 0.13.3 | Apache-2.0 |
-| `@firebase/messaging-compat` | 0.2.30 | Apache-2.0 |
+| `@firebase/messaging` | 0.13.4 | Apache-2.0 |
+| `@firebase/messaging-compat` | 0.2.31 | Apache-2.0 |
 | `@firebase/messaging-interop-types` | 0.2.6 | Apache-2.0 |
-| `@firebase/performance` | 0.7.14 | Apache-2.0 |
-| `@firebase/performance-compat` | 0.2.27 | Apache-2.0 |
+| `@firebase/performance` | 0.7.15 | Apache-2.0 |
+| `@firebase/performance-compat` | 0.2.28 | Apache-2.0 |
 | `@firebase/performance-types` | 0.2.5 | Apache-2.0 |
-| `@firebase/remote-config` | 0.9.3 | Apache-2.0 |
-| `@firebase/remote-config-compat` | 0.2.30 | Apache-2.0 |
+| `@firebase/remote-config` | 0.10.1 | Apache-2.0 |
+| `@firebase/remote-config-compat` | 0.2.32 | Apache-2.0 |
 | `@firebase/remote-config-types` | 0.5.2 | Apache-2.0 |
-| `@firebase/storage` | 0.14.6 | Apache-2.0 |
-| `@firebase/storage-compat` | 0.4.6 | Apache-2.0 |
+| `@firebase/storage` | 0.14.7 | Apache-2.0 |
+| `@firebase/storage-compat` | 0.4.7 | Apache-2.0 |
 | `@firebase/storage-types` | 0.8.5 | Apache-2.0 |
-| `@firebase/util` | 1.15.3 | Apache-2.0 |
+| `@firebase/util` | 1.15.4 | Apache-2.0 |
 | `@firebase/webchannel-wrapper` | 1.0.7 | Apache-2.0 |
-| `@grpc/grpc-js` | 1.14.6 | Apache-2.0 |
-| `@grpc/grpc-js/node_modules/@grpc/proto-loader` | 0.8.1 | Apache-2.0 |
-| `@grpc/proto-loader` | 0.7.15 | Apache-2.0 |
+| `@grpc/grpc-js` | 1.14.7 | Apache-2.0 |
+| `@grpc/proto-loader` | 0.8.1 | Apache-2.0 |
 | `@js-sdsl/ordered-map` | 4.4.2 | MIT |
+| `@opentelemetry/api` | 1.9.1 | Apache-2.0 |
+| `@opentelemetry/api-logs` | 0.223.0 | Apache-2.0 |
+| `@opentelemetry/browser-api` | 0.1.0 | Apache-2.0 |
+| `@opentelemetry/browser-instrumentation` | 0.11.0 | Apache-2.0 |
+| `@opentelemetry/browser-instrumentation/node_modules/@opentelemetry/semantic-conventions` | 1.45.0 | Apache-2.0 |
+| `@opentelemetry/browser-instrumentation/node_modules/web-vitals` | 6.2.3 | Apache-2.0 |
 | `@protobufjs/aspromise` | 1.1.2 | BSD-3-Clause |
 | `@protobufjs/base64` | 1.1.2 | BSD-3-Clause |
 | `@protobufjs/codegen` | 2.0.5 | BSD-3-Clause |
@@ -69,23 +89,30 @@ The browser uses Firebase modules and their helpers. The locked production graph
 | `ansi-styles` | 4.3.0 | MIT |
 | `ansi-styles/node_modules/color-convert` | 2.0.1 | MIT |
 | `ansi-styles/node_modules/color-name` | 1.1.4 | MIT |
+| `cjs-module-lexer` | 2.3.0 | MIT |
 | `cliui` | 8.0.1 | ISC |
 | `cliui/node_modules/ansi-regex` | 5.0.1 | MIT |
 | `cliui/node_modules/strip-ansi` | 6.0.1 | MIT |
 | `cliui/node_modules/wrap-ansi` | 7.0.0 | MIT |
 | `emoji-regex` | 8.0.0 | MIT |
+| `es-module-lexer` | 3.0.6 | MIT |
 | `escalade` | 3.2.0 | MIT |
 | `faye-websocket` | 0.11.4 | Apache-2.0 |
-| `firebase` | 13.1.0 | Apache-2.0 |
+| `firebase` | 13.5.1 | Apache-2.0 |
 | `get-caller-file` | 2.0.5 | ISC |
 | `http-parser-js` | 0.5.10 | MIT |
 | `idb` | 7.1.1 | ISC |
+| `import-in-the-middle` | 3.7.2 | Apache-2.0 |
 | `is-fullwidth-code-point` | 3.0.0 | MIT |
 | `lodash.camelcase` | 4.3.0 | MIT |
 | `long` | 5.3.2 | Apache-2.0 |
+| `module-details-from-path` | 1.0.4 | MIT |
 | `protobufjs` | 7.6.6 | BSD-3-Clause |
-| `re2js` | 2.9.0 | MIT |
+| `re2js` | 2.11.0 | MIT |
 | `require-directory` | 2.1.1 | MIT |
+| `require-in-the-middle` | 8.0.1 | MIT |
+| `require-in-the-middle/node_modules/debug` | 4.4.3 | MIT |
+| `require-in-the-middle/node_modules/ms` | 2.1.3 | MIT |
 | `safe-buffer` | 5.2.1 | MIT |
 | `string-width` | 4.2.3 | MIT |
 | `string-width/node_modules/ansi-regex` | 5.0.1 | MIT |
@@ -93,15 +120,15 @@ The browser uses Firebase modules and their helpers. The locked production graph
 | `tslib` | 2.8.1 | 0BSD |
 | `undici-types` | 8.9.0 | MIT |
 | `web-vitals` | 4.2.4 | Apache-2.0 |
-| `websocket-driver` | 0.7.5 | Apache-2.0 |
-| `websocket-extensions` | 0.1.4 | Apache-2.0 |
+| `websocket-driver` | 0.8.3 | Apache-2.0 |
+| `websocket-extensions` | 0.3.0 | Apache-2.0 |
 | `y18n` | 5.0.8 | ISC |
 | `yargs` | 17.7.3 | MIT |
 | `yargs-parser` | 21.1.1 | ISC |
 
 ## Preserved installed notices
 
-### `@grpc/grpc-js/LICENSE`, `@grpc/grpc-js/node_modules/@grpc/proto-loader/LICENSE`, `@grpc/proto-loader/LICENSE`
+### `@grpc/grpc-js/LICENSE`, `@grpc/proto-loader/LICENSE`
 
 Apache License
                            Version 2.0, January 2004
@@ -687,7 +714,29 @@ maintained libraries used by this software which have their own
 licenses; we recommend you read them, as their terms may differ from the
 terms above.
 
-### `long/LICENSE`
+### Shared license for OpenTelemetry, `import-in-the-middle` and `long`
+
+- `@firebase/crashlytics/node_modules/@opentelemetry/api/LICENSE`
+- `@firebase/crashlytics/node_modules/@opentelemetry/core/LICENSE`
+- `@firebase/crashlytics/node_modules/@opentelemetry/instrumentation/LICENSE`
+- `@firebase/crashlytics/node_modules/@opentelemetry/instrumentation-document-load/LICENSE`
+- `@firebase/crashlytics/node_modules/@opentelemetry/instrumentation-fetch/LICENSE`
+- `@firebase/crashlytics/node_modules/@opentelemetry/instrumentation-xml-http-request/LICENSE`
+- `@firebase/crashlytics/node_modules/@opentelemetry/otlp-exporter-base/LICENSE`
+- `@firebase/crashlytics/node_modules/@opentelemetry/otlp-transformer/LICENSE`
+- `@firebase/crashlytics/node_modules/@opentelemetry/resources/LICENSE`
+- `@firebase/crashlytics/node_modules/@opentelemetry/sdk-logs/LICENSE`
+- `@firebase/crashlytics/node_modules/@opentelemetry/sdk-metrics/LICENSE`
+- `@firebase/crashlytics/node_modules/@opentelemetry/sdk-trace/LICENSE`
+- `@firebase/crashlytics/node_modules/@opentelemetry/semantic-conventions/LICENSE`
+- `@firebase/crashlytics/node_modules/@opentelemetry/web-common/LICENSE`
+- `@opentelemetry/api/LICENSE`
+- `@opentelemetry/api-logs/LICENSE`
+- `@opentelemetry/browser-api/LICENSE`
+- `@opentelemetry/browser-instrumentation/LICENSE`
+- `@opentelemetry/browser-instrumentation/node_modules/@opentelemetry/semantic-conventions/LICENSE`
+- `import-in-the-middle/LICENSE`
+- `long/LICENSE`
 
 Apache License
                            Version 2.0, January 2004
@@ -1062,7 +1111,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-### `web-vitals/LICENSE`
+### `@opentelemetry/browser-instrumentation/node_modules/web-vitals/LICENSE`, `web-vitals/LICENSE`
 
 Apache License
                            Version 2.0, January 2004
@@ -1283,7 +1332,7 @@ specific language governing permissions and limitations under the License.
 
 ### `websocket-extensions/LICENSE.md`
 
-Copyright 2014-2020 James Coglan
+Copyright 2014-2026 James Coglan
 
 Licensed under the Apache License, Version 2.0 (the "License"); you may not use
 this file except in compliance with the License. You may obtain a copy of the
@@ -1352,6 +1401,172 @@ LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES
 OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
 WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
 ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+### `cjs-module-lexer/LICENSE`
+
+MIT License
+-----------
+
+Copyright (C) 2018-2020 Guy Bedford
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+### `es-module-lexer/LICENSE`
+
+MIT License
+-----------
+
+Copyright (C) 2018-2022 Guy Bedford
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+### `import-in-the-middle/LICENSE-3rdparty.csv`
+
+Component,Origin,License,Copyright
+require,module-details-from-path,MIT,Copyright 2016 Thomas Watson Steen
+dev,c8,ISC,"Copyright (c) 2017, Contributors"
+dev,imhotap,MIT,Copyright (c) 2019 Bryan English.
+
+### `import-in-the-middle/NOTICE`
+
+import-in-the-middle is licensed for use as follows:
+
+Copyright 2024 Node.js contributors. All rights reserved.
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+        http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+
+This license applies to parts of import-in-the-middle originating from the
+https://github.com/DataDog/import-in-the-middle repository:
+
+    This product includes software developed at Datadog (https://www.datadoghq.com/).
+
+    Copyright 2021 Datadog, Inc.
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+        http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+
+### `module-details-from-path/LICENSE`
+
+The MIT License (MIT)
+
+Copyright (c) 2016-2025 Thomas Watson Steen
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+### `require-in-the-middle/LICENSE`
+
+The MIT License (MIT)
+
+Copyright (c) 2016-2019, Thomas Watson Steen
+Copyright (c) 2019-2025, Elasticsearch B.V.
+Copyright (c) 2025+, require-in-the-middle contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+### `require-in-the-middle/node_modules/debug/LICENSE`
+
+(The MIT License)
+
+Copyright (c) 2014-2017 TJ Holowaychuk <tj@vision-media.ca>
+Copyright (c) 2018-2021 Josh Junon
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+and associated documentation files (the 'Software'), to deal in the Software without restriction,
+including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+### `require-in-the-middle/node_modules/ms/license.md`
+
+The MIT License (MIT)
+
+Copyright (c) 2020 Vercel, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
 
 ## Development dependencies with missing lockfile license metadata
